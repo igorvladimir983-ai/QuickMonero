@@ -162,3 +162,4 @@ projects. Their original copyright notices and license terms are retained in the
 repository and distributed application.
 
 QuickMonero is independently maintained by the AltForger community.
+​Updated documentation note.
